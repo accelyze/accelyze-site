@@ -107,7 +107,7 @@ For any consultancy you haven't worked with before, a small paid pilot is the ri
 
 Pilots benefit both sides. The firm gets a chance to demonstrate capability without asking for upfront trust. The buyer gets a chance to evaluate the team in real work rather than in sales conversations. The pilot's success criteria are also the eval harness for the larger engagement, so the work isn't thrown away.
 
-For pilot scoping specifically, see [our founder's guide to GenAI POCs](/genai-poc-founders-guide).
+For pilot scoping specifically, see [our founder's guide to GenAI POCs](./genai-poc-founders-guide).
 
 ## The broader direction of the consultancy market
 

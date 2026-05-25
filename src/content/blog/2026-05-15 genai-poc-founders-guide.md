@@ -12,7 +12,7 @@ tags:
 
 The GenAI POC is the dominant form of early-stage corporate AI work. Six to twelve weeks. Constrained budget. A target executive who wants to see whether this is real before approving anything bigger. The wrong outcome isn't usually "the POC failed." It's "the POC was inconclusive and now nobody can decide what to do next."
 
-This post is the playbook we'd give a founder or engineering leader running their first GenAI POC on Google Cloud. Some of it overlaps with [our full engagement playbook](genai-engagement-playbook); think of this as the compressed version aimed at the smaller initial commitment.
+This post is the playbook we'd give a founder or engineering leader running their first GenAI POC on Google Cloud. Some of it overlaps with [our full engagement playbook](./genai-engagement-playbook); think of this as the compressed version aimed at the smaller initial commitment.
 
 ## Before you start: get the credits
 
@@ -44,7 +44,7 @@ Write the decision down. Share it with the executive sponsor. Confirm they agree
 
 "It works" is not a success criterion. "It achieves 80% accuracy on a defined test set with 200 examples" is. "Users in the pilot rate the experience 4 or higher on average" is. "It reduces our manual processing time by at least 50% in a controlled comparison" is.
 
-This needs to be defined before you start building. If you can't define it, you don't know what you're trying to build. See [our evaluation guide](evaluating-genai-before-shipping) for the eval mechanics.
+This needs to be defined before you start building. If you can't define it, you don't know what you're trying to build. See [our evaluation guide](./evaluating-genai-before-shipping) for the eval mechanics.
 
 **3. What's out of scope?**
 
