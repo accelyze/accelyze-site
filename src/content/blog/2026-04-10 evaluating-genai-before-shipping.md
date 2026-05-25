@@ -167,7 +167,7 @@ We trigger evals from Cloud Build on every prompt change, every tool definition 
 
 ## Where teams get this wrong
 
-**They wait too long to start.** The eval harness is the lowest-leverage thing to build until you have a system, at which point it becomes the highest-leverage thing. Build it first. See [the engagement playbook](/genai-engagement-playbook) on this.
+**They wait too long to start.** The eval harness is the lowest-leverage thing to build until you have a system, at which point it becomes the highest-leverage thing. Build it first. See [the engagement playbook](/blog/genai-engagement-playbook) on this.
 
 **Their goldens are too easy.** A 95% pass rate on goldens that consist of softball questions doesn't mean the system is good. Goldens should include the cases the system struggles with, weighted appropriately. The "edge_case" difficulty bucket is where the interesting signal lives.
 
@@ -201,4 +201,4 @@ The built-in templates are particularly useful because they've been validated ag
 
 ## How Accelyze helps
 
-We design and build eval harnesses as part of every GenAI engagement, in Phase 2 of [our engagement playbook](/genai-engagement-playbook). The work includes golden set construction (often involving SME interviews), scorer design and calibration, Vertex AI Evals pipeline setup, and Cloud Build integration. We also help teams retrofit eval harnesses onto existing GenAI applications that shipped without one. If your team is shipping GenAI without measurable quality criteria, [get in touch](https://accelyze.ai/contact).
+We design and build eval harnesses as part of every GenAI engagement, in Phase 2 of [our engagement playbook](/blog/genai-engagement-playbook). The work includes golden set construction (often involving SME interviews), scorer design and calibration, Vertex AI Evals pipeline setup, and Cloud Build integration. We also help teams retrofit eval harnesses onto existing GenAI applications that shipped without one. If your team is shipping GenAI without measurable quality criteria, [get in touch](https://accelyze.ai/contact).

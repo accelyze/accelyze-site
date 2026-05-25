@@ -162,7 +162,7 @@ Gemini Agent (Vertex AI Agent Builder, now part of the Gemini Enterprise Agent P
         Routes to merchant for review
 ```
 
-The agent doesn't auto-publish. It proposes. The merchant edits and publishes. This is the agent-assist pattern from [our customer support post](/genai-customer-support-vertex), applied to a different workflow.
+The agent doesn't auto-publish. It proposes. The merchant edits and publishes. This is the agent-assist pattern from [our customer support post](/blog/genai-customer-support-vertex), applied to a different workflow.
 
 ## Operational AI
 
@@ -212,7 +212,7 @@ The backbone for any of these is having product, order, and behavioral data colo
 AI Commerce Search sits on top, integrating with the structured catalog and the embeddings.
 ```
 
-BigQuery as the substrate matters because it's where the analytical questions get answered. "Which enriched listings outperformed the originals by conversion rate?" "What's the relationship between search query reformulation and purchase?" These are SQL queries, not RAG queries. The eval harness for the GenAI features lives in BigQuery too. See [our evaluation guide](/evaluating-genai-before-shipping).
+BigQuery as the substrate matters because it's where the analytical questions get answered. "Which enriched listings outperformed the originals by conversion rate?" "What's the relationship between search query reformulation and purchase?" These are SQL queries, not RAG queries. The eval harness for the GenAI features lives in BigQuery too. See [our evaluation guide](/blog/evaluating-genai-before-shipping).
 
 ## Vertical specifics
 

@@ -143,7 +143,7 @@ Real customer conversations are the gold standard for the eval set. Some access 
 - Include adversarial cases: angry customers, ambiguous requests, multi-issue conversations, edge-case policies.
 - Include "should escalate" cases. These are the goldens where the right answer is to hand off, not to attempt resolution.
 
-Store goldens in BigQuery, version them, version the annotation guidelines too. See [the full eval guide](/evaluating-genai-before-shipping) for the harness mechanics.
+Store goldens in BigQuery, version them, version the annotation guidelines too. See [the full eval guide](/blog/evaluating-genai-before-shipping) for the harness mechanics.
 
 ## The metrics that catch problems in production
 

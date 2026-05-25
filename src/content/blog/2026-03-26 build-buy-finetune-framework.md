@@ -39,7 +39,7 @@ Most enterprise use cases land on rungs 2 through 4. Rungs 5 and 6 are correct i
 
 When to use it: exploration, baseline measurement, cases where the task sits well within Gemini's pre-training distribution.
 
-Gemini 2.5 Flash and Gemini 2.5 Pro (and Gemini 3.1 Pro on the reasoning frontier) are extraordinarily capable out of the box. Summarization, classification, extraction, translation, code generation, question-answering on common domains. These often need nothing more than a well-formed prompt. Step one in every engagement is measuring how well stock Gemini performs on your eval set (see [how to evaluate a GenAI application](/evaluating-genai-before-shipping)). If it clears your threshold, stop there.
+Gemini 2.5 Flash and Gemini 2.5 Pro (and Gemini 3.1 Pro on the reasoning frontier) are extraordinarily capable out of the box. Summarization, classification, extraction, translation, code generation, question-answering on common domains. These often need nothing more than a well-formed prompt. Step one in every engagement is measuring how well stock Gemini performs on your eval set (see [how to evaluate a GenAI application](/blog/evaluating-genai-before-shipping)). If it clears your threshold, stop there.
 
 **Cost**: lowest. Gemini 2.5 Flash runs at roughly $0.15 per 1M input tokens and $0.60 per 1M output tokens (verify current pricing in the GCP console; 2.5 Flash-Lite and the 3.1 Flash-Lite preview are cheaper still for high-throughput tiers). For most enterprise query volumes, the model spend is negligible next to engineering cost.
 
@@ -90,7 +90,7 @@ For those cases, move to Rung 4.
 
 When to use it: when Rung 3 doesn't give you enough control over retrieval quality, latency, or logic. When you need hybrid search. When your retrieval is multi-hop or graph-structured.
 
-This is where most enterprise GenAI systems end up. The pipeline: embed queries, retrieve from AlloyDB `pgvector` or Vertex AI Vector Search, rerank, inject into Gemini's context. See our [five RAG patterns on Google Cloud](/rag-patterns-on-gcp) for the full pattern library.
+This is where most enterprise GenAI systems end up. The pipeline: embed queries, retrieve from AlloyDB `pgvector` or Vertex AI Vector Search, rerank, inject into Gemini's context. See our [five RAG patterns on Google Cloud](/blog/rag-patterns-on-gcp) for the full pattern library.
 
 Custom RAG is more powerful than Rung 3, but it carries operational cost. You own the embedding pipeline, the index, the retrieval logic, the performance tuning. That's engineering work, not configuration work. It's the right trade when retrieval quality is the difference between a system that works and one that doesn't.
 
@@ -126,7 +126,7 @@ When to use it: data sovereignty that prevents sending data to Google's inferenc
 
 GKE with GPU node pools (A100, H100, L4) running vLLM or TGI is the standard pattern. Models include Llama 4, Mistral, Gemma 3, DeepSeek, and others. Vertex AI Model Garden offers pre-optimized containers for GKE deployment.
 
-Anthropic Claude is also available on Vertex AI through Model Garden — including Claude Opus 4.7 (GA April 2026) as the most capable tier, Sonnet 4.6 as the cost/quality default, and Opus 4.6 still available, all with 1M-token context. Anthropic serves the model, GCP bills it. This matters for use cases where Claude's long-context reasoning or instruction following beats Gemini. We'll recommend it when it's the right tool. See [multi-model architectures on GCP](/multi-model-architectures-gcp) for that discussion.
+Anthropic Claude is also available on Vertex AI through Model Garden — including Claude Opus 4.7 (GA April 2026) as the most capable tier, Sonnet 4.6 as the cost/quality default, and Opus 4.6 still available, all with 1M-token context. Anthropic serves the model, GCP bills it. This matters for use cases where Claude's long-context reasoning or instruction following beats Gemini. We'll recommend it when it's the right tool. See [multi-model architectures on GCP](/blog/multi-model-architectures-gcp) for that discussion.
 
 **Cost**: GPU compute is expensive. L4 is the cost-efficient inference tier. A100s and H100s are for high-throughput or very large models. At low to moderate volumes, Rung 6 is almost never cheaper than Vertex AI managed inference.
 
@@ -170,10 +170,10 @@ Enterprise buyers have governance requirements that can push you up or down the 
 
 ## How to use this in practice
 
-Start at Rung 1. Build the eval harness first (see the [engagement playbook](/genai-engagement-playbook)). Measure Rung 1 against the eval. If it passes, you're done. If not, climb to Rung 2 and measure again. Keep going until you clear the threshold.
+Start at Rung 1. Build the eval harness first (see the [engagement playbook](/blog/genai-engagement-playbook)). Measure Rung 1 against the eval. If it passes, you're done. If not, climb to Rung 2 and measure again. Keep going until you clear the threshold.
 
 The instinct to jump to Rung 5 ("we need to fine-tune on our proprietary data") is understandable but almost always premature. Fine-tuning is a real investment in engineering time and ongoing maintenance. Rungs 2 through 4 are faster, cheaper, and easier to keep running. They're the right answer most of the time.
 
 ## How Accelyze helps
 
-We run this framework, including building the eval harness, measuring each rung, and recommending the lowest-complexity approach that meets your requirements, as part of the standard [engagement playbook](/genai-engagement-playbook). If you're unsure whether your use case needs fine-tuning, grounding, or a custom RAG pipeline, that's exactly the question we answer in Phase 1 and Phase 2 of an engagement. [Get in touch](https://accelyze.ai/contact/) to talk through your use case.
+We run this framework, including building the eval harness, measuring each rung, and recommending the lowest-complexity approach that meets your requirements, as part of the standard [engagement playbook](/blog/genai-engagement-playbook). If you're unsure whether your use case needs fine-tuning, grounding, or a custom RAG pipeline, that's exactly the question we answer in Phase 1 and Phase 2 of an engagement. [Get in touch](https://accelyze.ai/contact/) to talk through your use case.

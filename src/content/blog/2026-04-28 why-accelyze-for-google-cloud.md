@@ -18,7 +18,7 @@ We made a bet on Google Cloud. This post is why.
 
 The model platform is the load-bearing part of the choice. Gemini, taken as a family of models on Vertex AI, has a specific shape we find useful.
 
-**Multimodality that actually works.** Gemini's image, audio, and (now) video input handling is genuinely strong, not bolted-on. For workloads that need to reason over documents, screenshots, product images, charts, or recordings (which is a lot of enterprise workloads), this is a real capability difference, not a marketing claim. Our [document intelligence](/document-intelligence-gcp) and [e-commerce ops](/genai-ecommerce-ops-gcp) reference builds lean on this directly.
+**Multimodality that actually works.** Gemini's image, audio, and (now) video input handling is genuinely strong, not bolted-on. For workloads that need to reason over documents, screenshots, product images, charts, or recordings (which is a lot of enterprise workloads), this is a real capability difference, not a marketing claim. Our [document intelligence](/blog/document-intelligence-gcp) and [e-commerce ops](/blog/genai-ecommerce-ops-gcp) reference builds lean on this directly.
 
 **Long context as a usable feature, not a benchmark trick.** Gemini's 1M+ token context window is functionally usable in production. Cost-aware (with context caching), reasonably fast (especially in Flash variants), and accurate at retrieval-style tasks over long inputs. Our clients use it for whole-document reasoning, multi-document synthesis, and conversation memory in ways that weren't practical on earlier-generation models.
 
@@ -26,7 +26,7 @@ The model platform is the load-bearing part of the choice. Gemini, taken as a fa
 
 **Pace of improvement.** The Gemini family has shipped meaningful improvements every few months. The 2.0 to 2.5 transition added native reasoning ("thinking") and an explicit Flash-Lite tier; the 3.x line (Gemini 3.1 Pro and 3 Flash, both currently in preview) pushes the reasoning frontier further and tightens the agent runtime story. The trajectory matters because we're committing to a 3 to 5 year platform bet, not a snapshot.
 
-Gemini isn't always the right model. We discuss when it isn't in our [multi-model architectures post](/multi-model-architectures-gcp). But as a default, it's the model we reach for first.
+Gemini isn't always the right model. We discuss when it isn't in our [multi-model architectures post](/blog/multi-model-architectures-gcp). But as a default, it's the model we reach for first.
 
 ## What Vertex AI gets right
 
@@ -34,11 +34,11 @@ The model alone isn't the bet. The bet is the model in the context of a producti
 
 **Agent Builder as a usable orchestration layer.** Vertex AI Agent Builder is a real product, not a research demo — and at Cloud Next 2026 it was consolidated, alongside the open-source Agent Development Kit (ADK), the managed Agent Engine runtime, and the low-code Agent Studio canvas, under the Gemini Enterprise Agent Platform. Function calling, tool integration, deterministic playbook routing, a hosted runtime, integration with Dialogflow CX for conversation surfaces. It's the right starting point for production agents, and the time-to-first-shipped-agent — whether via Agent Builder, ADK on Agent Engine, or Agent Studio — is meaningfully shorter than rolling your own.
 
-**Vertex AI Search (Agent Search) as the grounding default.** For knowledge-grounded GenAI, Vertex AI Search — now also branded Agent Search, with AI Commerce Search as the retail variant — is the path of least resistance. Ingest documents, get a managed search index with citations, ground Gemini against it. Most use cases that would require a custom RAG pipeline on other platforms work on Vertex AI Search out of the box. See our [RAG patterns post](/rag-patterns-on-gcp) for when it isn't enough and when it is.
+**Vertex AI Search (Agent Search) as the grounding default.** For knowledge-grounded GenAI, Vertex AI Search — now also branded Agent Search, with AI Commerce Search as the retail variant — is the path of least resistance. Ingest documents, get a managed search index with citations, ground Gemini against it. Most use cases that would require a custom RAG pipeline on other platforms work on Vertex AI Search out of the box. See our [RAG patterns post](/blog/rag-patterns-on-gcp) for when it isn't enough and when it is.
 
 **Model Garden as a unified entry point.** Anthropic Claude (including Opus 4.7, GA April 2026, plus Sonnet 4.6 and Opus 4.6 with 1M-token context), Meta Llama, Mistral, Gemma, plus various specialists, all available via Vertex AI with the same enterprise data protection, the same observability, the same billing. The "we picked the right cloud and now we can use whatever model wins" story is real on GCP in a way it isn't elsewhere.
 
-**Evals as a first-class product.** The Vertex AI Gen AI evaluation service (formerly informally "Vertex AI Evals") is a real evaluation product, not a wiki page. Built-in metrics, custom LLM-as-judge support, agent-trajectory evaluation for the agentic workloads this series ships, integration with BigQuery and the rest of the GCP analytics stack. It makes our [evaluation guide](/evaluating-genai-before-shipping) practical to implement instead of bespoke.
+**Evals as a first-class product.** The Vertex AI Gen AI evaluation service (formerly informally "Vertex AI Evals") is a real evaluation product, not a wiki page. Built-in metrics, custom LLM-as-judge support, agent-trajectory evaluation for the agentic workloads this series ships, integration with BigQuery and the rest of the GCP analytics stack. It makes our [evaluation guide](/blog/evaluating-genai-before-shipping) practical to implement instead of bespoke.
 
 ## The data gravity argument
 
@@ -83,9 +83,9 @@ Clients don't usually care about our cloud-choice rationale. They care about whe
 What you get when you work with Accelyze on Google Cloud:
 
 - Senior engineering judgment from people who've shipped on this stack
-- A 90-day engagement model with defined gates and deliverables ([the playbook](/genai-engagement-playbook))
-- A reference architecture that's been through production ([the architecture](/reference-architecture-genai-gcp))
-- An honest decision framework about model and approach ([the framework](/build-buy-finetune-framework))
+- A 90-day engagement model with defined gates and deliverables ([the playbook](/blog/genai-engagement-playbook))
+- A reference architecture that's been through production ([the architecture](/blog/reference-architecture-genai-gcp))
+- An honest decision framework about model and approach ([the framework](/blog/build-buy-finetune-framework))
 - The kind of process discipline (eval harnesses, ADRs, runbooks) that distinguishes consultancies that ship from consultancies that pitch
 
 What you don't get: multi-cloud architecture for its own sake, every-tech-is-equal hedging, "let's see what works" engagement scoping.

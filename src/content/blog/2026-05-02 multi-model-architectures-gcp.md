@@ -69,7 +69,7 @@ The important thing: Claude on Vertex AI is *not* a multi-cloud architecture. It
 
 ## When open-weights on GKE is worth it
 
-We've already covered this in the [build vs. buy vs. fine-tune framework](/build-buy-finetune-framework). The short version: it's worth it for data sovereignty requirements that can't be met any other way, for very high token volumes where managed inference cost becomes the dominant cost line, and for specialist models that aren't available as managed endpoints.
+We've already covered this in the [build vs. buy vs. fine-tune framework](/blog/build-buy-finetune-framework). The short version: it's worth it for data sovereignty requirements that can't be met any other way, for very high token volumes where managed inference cost becomes the dominant cost line, and for specialist models that aren't available as managed endpoints.
 
 For most enterprises, it's not worth it. GPU operations are real engineering work, and managed inference is dramatically more cost-effective at low to moderate scale than people assume.
 

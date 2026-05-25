@@ -202,7 +202,7 @@ Standard generation evals (does the response contain the right answer) aren't en
 - **Tool argument goldens**: did it pass the right arguments? Particularly for IDs, dates, and enum values.
 - **Tool sequence goldens**: for multi-step tasks, did it call the tools in the right order?
 
-These live alongside response-quality goldens in your eval harness. See [the full evaluation post](/evaluating-genai-before-shipping) for harness design.
+These live alongside response-quality goldens in your eval harness. See [the full evaluation post](/blog/evaluating-genai-before-shipping) for harness design.
 
 ### Regression suites
 

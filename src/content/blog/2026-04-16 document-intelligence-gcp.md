@@ -198,7 +198,7 @@ Either way, capture the human's correction. When a reviewer changes "Subtotal: $
 
 **Accounts payable.** Invoice ingestion, three-way match against POs and receiving documents, exception handling. Document AI's pre-trained invoice processor is solid out of the box, customization captures the long tail.
 
-**Contract review.** Different shape from invoices. Document AI Layout Parser for structure, Gemini for clause-level analysis. We've covered this in the worked example in [the build vs. buy vs. fine-tune framework](/build-buy-finetune-framework).
+**Contract review.** Different shape from invoices. Document AI Layout Parser for structure, Gemini for clause-level analysis. We've covered this in the worked example in [the build vs. buy vs. fine-tune framework](/blog/build-buy-finetune-framework).
 
 **KYC / onboarding.** ID verification, proof-of-address documents, beneficial ownership documentation. Specialized processors plus Gemini reasoning over the combination of documents (does this person's address match across all submitted documents?).
 

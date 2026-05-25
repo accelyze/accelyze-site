@@ -34,7 +34,7 @@ Phase 1 deliverables:
 - Use-case ranking matrix with scoring rationale
 - Data audit: what exists, what needs collecting or labeling, what's blocked by governance
 - Recommended primary use case plus one or two runner-up alternatives
-- Initial architecture sketch (linking to our [reference architecture](/reference-architecture-genai-gcp)) with components identified per use case
+- Initial architecture sketch (linking to our [reference architecture](/blog/reference-architecture-genai-gcp)) with components identified per use case
 - Go/no-go recommendation with written rationale
 
 A pattern we see often: the use case the client wants to build is the third-best one they have. The best is usually something operational and unglamorous (document extraction, classification, internal search) with clear ground truth and measurable impact. We push for that one.
@@ -77,7 +77,7 @@ Three two-week sprints:
 
 End of Sprint 3, a small group of internal users (5 to 15 people) gets access. Their feedback is structured. We're not asking "do you like it." We're asking them to complete five specific tasks and tell us where the system failed.
 
-Architecture is the [Accelyze reference stack](/reference-architecture-genai-gcp) from day one. Cloud Run, Vertex AI, AlloyDB or Vertex AI Vector Search depending on corpus size, Pub/Sub for async events, Cloud Logging for observability. No localhost infrastructure that needs replacing later.
+Architecture is the [Accelyze reference stack](/blog/reference-architecture-genai-gcp) from day one. Cloud Run, Vertex AI, AlloyDB or Vertex AI Vector Search depending on corpus size, Pub/Sub for async events, Cloud Logging for observability. No localhost infrastructure that needs replacing later.
 
 Phase 3 deliverables:
 - Running prototype on GCP (non-prod environment)
@@ -129,7 +129,7 @@ Real engagements compress or expand this timeline based on integration complexit
 
 **"Let's pilot it with real customers."** A GenAI system that hasn't passed an eval threshold isn't ready for customer-facing use. The internal pilot in Phase 3 Sprint 3 is the buffer. Real customer traffic comes after Phase 4 hardening, not before.
 
-**Model-first scoping**. "We want to fine-tune Gemini on our data" isn't a use case. It's a technique choice made before a problem has been defined. We evaluate fine-tuning against grounding and retrieval-augmented approaches in the context of a specific use case and a running eval harness. Sometimes fine-tuning is the right answer. Most of the time, especially in a 90-day engagement, it isn't. See our [build vs. buy vs. fine-tune framework](/build-buy-finetune-framework) for how we call that.
+**Model-first scoping**. "We want to fine-tune Gemini on our data" isn't a use case. It's a technique choice made before a problem has been defined. We evaluate fine-tuning against grounding and retrieval-augmented approaches in the context of a specific use case and a running eval harness. Sometimes fine-tuning is the right answer. Most of the time, especially in a 90-day engagement, it isn't. See our [build vs. buy vs. fine-tune framework](/blog/build-buy-finetune-framework) for how we call that.
 
 **Infrastructure left as an exercise.** Prototype and production system run on the same GCP infrastructure from day one. The only difference is scale tier and security controls. Phase 4 is a matter of configuring what's already in place, not replacing what was built.
 

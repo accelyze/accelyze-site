@@ -186,7 +186,7 @@ Common failure modes:
 - Cost. Multiple Gemini calls per user query.
 - Infinite loops or runaway tool use. Set a max-turns limit, log every tool call, monitor in Cloud Trace.
 
-See [our agent guardrails post](/genai-agents-guardrails) for the discipline around this.
+See [our agent guardrails post](/blog/genai-agents-guardrails) for the discipline around this.
 
 ## Pattern 4: GraphRAG
 
@@ -266,7 +266,7 @@ A few things we see fail in production regardless of pattern:
 
 **Stale corpus.** Whoever wrote the ingestion job is usually not the one who notices three months later that it stopped running. Monitor ingestion freshness as part of your observability. Alert on documents not updated within a defined window.
 
-**No retrieval evaluation.** End-to-end evals catch generation problems. Retrieval-specific evals (was the right chunk in the top-k) catch the upstream problem. Build both. See [our evaluation guide](/evaluating-genai-before-shipping).
+**No retrieval evaluation.** End-to-end evals catch generation problems. Retrieval-specific evals (was the right chunk in the top-k) catch the upstream problem. Build both. See [our evaluation guide](/blog/evaluating-genai-before-shipping).
 
 ## How Accelyze helps
 

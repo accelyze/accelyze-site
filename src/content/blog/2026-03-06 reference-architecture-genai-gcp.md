@@ -104,7 +104,7 @@ This is one of those things that looks like overengineering for the first month 
 
 ### Where the eval loop closes
 
-Production traffic flows into Cloud Logging. A Pub/Sub subscription routes sampled requests into BigQuery. Vertex AI Evals runs nightly against that dataset and compares current output against goldens plus an LLM-as-judge. Regressions trip a Cloud Monitoring alert before a customer complaint does. See [our upcoming evaluation guide](/evaluating-genai-before-shipping) for the full harness.
+Production traffic flows into Cloud Logging. A Pub/Sub subscription routes sampled requests into BigQuery. Vertex AI Evals runs nightly against that dataset and compares current output against goldens plus an LLM-as-judge. Regressions trip a Cloud Monitoring alert before a customer complaint does. See [our upcoming evaluation guide](/blog/evaluating-genai-before-shipping) for the full harness.
 
 ### Where caching lives
 
@@ -232,7 +232,7 @@ Some things rarely appear in architecture diagrams but always appear in post-lau
 
 When we tell a client "we'll build you a production-grade GenAI system," this is what we mean concretely: Cloud Run for the API surface, Vertex AI Agent Builder for orchestration, Gemini for generation, AlloyDB and Vertex AI Vector Search for retrieval, BigQuery as the analytical backbone, Pub/Sub for the async event stream. Evals in the Vertex AI Gen AI evaluation service on top. Logging and tracing in Cloud Logging and Cloud Trace. Perimeter controls in VPC-SC and CMEK if the engagement needs them.
 
-The decisions inside this architecture (which retrieval store, whether to put Agent Builder in front of Gemini or call it directly, when to ground via Vertex AI Search) are the ones we will walk through in our [build vs. buy vs. fine-tune framework](/build-buy-finetune-framework) and during the [engagement playbook](/genai-engagement-playbook) Phase 1 discovery.
+The decisions inside this architecture (which retrieval store, whether to put Agent Builder in front of Gemini or call it directly, when to ground via Vertex AI Search) are the ones we will walk through in our [build vs. buy vs. fine-tune framework](/blog/build-buy-finetune-framework) and during the [engagement playbook](/blog/genai-engagement-playbook) Phase 1 discovery.
 
 ## How Accelyze helps
 
