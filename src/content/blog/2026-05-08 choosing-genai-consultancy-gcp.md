@@ -1,5 +1,5 @@
 ---
-title: "How to Choose a GenAI Consultancy on Google Cloud
+title: "How to Choose a GenAI Consultancy on Google Cloud"
 description: "A buyer's guide. The signals that actually predict good delivery, the ones that don't, and the questions to ask in a scoping conversation before you sign anything."
 slug: "choosing-genai-consultancy-gcp"
 date: 2026-05-08
